@@ -1,5 +1,3 @@
-# Simple Koa2 - React - Redux boilerplate
-
 ## Project setup guide:
 Before we start we need to setup a project folder and initialise the package.json.
 ```bash
